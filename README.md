@@ -1,4 +1,4 @@
-# Sistema de Gestión de Pacientes - Prueba Técnica SIHOS
+# Sistema de Gestión de Pacientes - Prueba Técnica
 
 Desarrollo integral de un sistema web (Backend + Frontend) para el listado y administración de pacientes, cumpliendo la totalidad de los requerimientos técnicos y desafíos opcionales solicitados en la prueba técnica para el cargo de Desarrollador EST-SEM.
 
@@ -84,5 +84,3 @@ Credenciales del Usuario Administrador (Seeder)
 Correo / Usuario: admin@mail.com
 
 Contraseña: 1234567890
-
-Desarrollado para la prueba técnica de SIHOS.
